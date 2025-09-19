@@ -1,0 +1,178 @@
+/* responsive for mobile devices */
+
+@media screen and (max-width: 600px) {
+    header, main{
+        padding: 0 25px;
+    }
+    .site-title{
+        font-size: 20px;
+        margin-bottom: 16px;
+    }
+
+    /* nav related styles */
+    header .menu{
+        padding: 20px 0;
+    }
+    .menu .link-area .link-container{
+        display: none;
+    }
+    .link-area img{
+        width: 40px;
+        display: inline;
+    }
+    
+    /* banner related styles */
+    .banner h2{
+        font-size: 22px;
+        margin-bottom: 8px;
+    }
+    .banner p{
+        max-width: 500px;
+        margin-bottom: 32px;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 21px;
+        padding: 0 20px;
+    }
+    .banner-form{
+        flex-direction: column;
+        width: 90%;
+    }
+    .banner-form input, .banner-form select, .banner-form .btn-primary{
+        width: 100% !important;
+    }
+    .banner-form .btn-primary{
+        padding: 16px 32px !important;
+    }
+    .banner-form select{
+        background-position-x: 97%;
+    }
+
+    /* popular torus related styles */
+    .popular-torus{
+        flex-direction: column;
+        padding: 25px 0;
+    }
+    .popular-torus-content h2{
+        font-size: 20px;
+        margin-bottom: 16px;
+    }
+    .popular-torus-content p, .popular-torus-content ul li{
+        max-width: 100%;
+        font-size: 15px;
+        line-height: 26px;
+        margin-bottom: 14px;
+    }
+    .popular-torus-images img{
+        max-height: 350px;
+        width: 100%;
+        object-fit: fill;
+        border-radius: 16px;
+        margin-top: 24px;
+    }
+
+    /* destination related styles */
+    .destination{
+        margin-bottom: 24px;
+    }
+    .destination-content{
+        margin-bottom: 16px;
+    }
+    .destination-content p{
+        max-width: 400px;
+        line-height: 24px;
+        font-size: 14px;
+    }
+    .destination-images{
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+    .img-1, .img-2, .img-3, .img-4, .img-5, .img-6, .img-7{
+        font-size: 25px;
+        height: 250px;
+    }
+
+    /* features related styles */
+
+    .features-heading p{
+        font-size: 14px;
+        line-height: 24px;
+        max-width: 400px;
+    }
+    .features-tab{
+        margin-top: 16px;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+    .features-details p{
+        font-size: 14px;
+        line-height: 24px;
+    }
+    .features-details h2{
+        font-size: 20px;
+        margin: 16px 0;
+    }
+    .features-details img{
+        width: 48px;
+    }
+
+    /* newsletter related styles */
+    .newsletter-container{
+        margin: 24px 0;
+        flex-direction: column;
+        gap: 16px;
+    }
+    .newsletter-content{
+        border: 2px solid #F1023E;
+        padding: 24px;
+        width: 100%;
+    }
+    .newsletter-content h2{
+        font-size: 20px;
+        margin-bottom: 8px;
+    }
+    .newsletter-content p{
+        max-width: 100%;
+        font-size: 14px;
+        line-height: 24px; 
+    }
+    .newsletter-content hr{
+        margin: 16px 0;
+    }
+    .subscribe-form .btn-primary{
+        margin-top: 4px;
+    }
+    .discount-container{
+        width: 100%;
+    }
+    .discount-content{
+        bottom: 50px;
+    }
+    .discount-content p{
+        font-size: 18px;
+    }
+    .discount-content h3{
+        font-size: 24px;
+    }
+
+    /* footer related styles */
+    .footer{
+        padding: 30px 0;
+    }
+    .footer p{
+        font-size: 14px;
+        line-height: 24px; 
+        max-width: 400px;
+        margin-bottom: 16px;
+    }
+    .footer hr{
+        margin: 24px auto;
+        max-width: 400px;
+    }
+
+    .footer p:last-child{
+        font-size: 14px;
+    }
+}

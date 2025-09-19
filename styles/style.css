@@ -1,0 +1,375 @@
+@import url('https://fonts.googleapis.com/css2?family=Mulish:wght@300;400;500;600;700;800;900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* common styles */
+*, body{
+    font-family: 'Mulish', sans-serif;
+}
+header, main{
+    max-width: 1400px;
+    margin: 0 auto;
+}
+.btn-primary{
+    background: #F1023E;
+    border-radius: 8px;
+    padding: 16px 32px;
+    
+    color: #fff;
+    font-size: 16px;
+    font-weight: 700;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    letter-spacing: 1.5px;
+}
+.site-title{
+    color: #141414;
+    font-size: 40px;
+    font-weight: 800;
+    margin-bottom: 24px;
+}
+
+/* nav related styles */
+.menu{
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 0;
+    align-items: center;
+}
+.logo-area img{
+    max-width: 150px;
+    object-fit: cover;
+    vertical-align: middle;
+}
+.link-area ul{
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+.link-area ul li a{
+    text-decoration: none;
+    color: #141414;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+}
+.link-area ul li .active{
+    color: #F1023E;
+    font-weight: 800;
+}
+.link-area img{
+    display: none;
+}
+
+/* banner related styles */
+.banner{
+    border-radius: 16px;
+    background: linear-gradient(180deg, rgba(19, 19, 24, 0.80) 0%, rgba(19, 19, 24, 0.00) 100%), url("../images/banner.png");
+    height: 500px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.banner h2{
+    color: #FFF;
+    font-size: 64px;
+    font-weight: 800;
+    margin-bottom: 24px;
+}
+.banner p{
+    color: #FFF;
+    text-align: center;
+    font-weight: 500;
+    line-height: 26px; 
+    max-width: 676px;
+    margin-bottom: 50px;
+}
+.banner-form{
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.30);
+    padding: 16px;
+    display: flex;
+    gap: 24px;
+}
+.banner-form input, .banner-form select{
+    padding: 16px;
+    border-radius: 8px;
+    background: #FFF;
+    border: none;
+    outline: none;
+    width: 170px;
+    color: rgba(19, 19, 24, 0.50);
+    font-size: 16px;
+    cursor: pointer;
+}
+.banner-form select{
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: url("../images/select-arrow.svg");
+    background-repeat: no-repeat;
+    background-position-x: 92%;
+    background-position-y: 15px;
+}
+.btn-primary img{
+    vertical-align: middle;
+    margin-right: 5px;
+}
+
+/* popular torus related styles */
+.popular-torus{
+    display: flex;
+    padding: 100px 0;
+    justify-content: space-between;
+}
+.popular-torus-content p{
+    color: rgba(19, 19, 24, 0.70);
+    line-height: 26px; 
+    max-width: 500px;
+    margin-bottom: 24px;
+}
+.popular-torus-content ul{
+    margin-bottom: 8px;
+    margin-left: 30px;
+}
+.popular-torus-content ul li{
+    margin-bottom: 16px;
+    max-width: 500px;
+    color: rgba(19, 19, 24, 0.70);
+    line-height: 26px; 
+}
+.popular-torus-images img{
+    max-height: 535px;
+}
+
+/* destination related styles */
+.destination{
+    margin-bottom: 100px;
+}
+.destination-content{
+    text-align: center;
+    margin-bottom: 48px;
+}
+.destination-content p{
+    color: rgba(19, 19, 24, 0.70);
+    max-width: 700px;
+    line-height: 26px; 
+    margin: 0 auto;
+}
+.destination-images{
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 30px;
+}
+.img-1{
+    background-image: url("../images/maldives.png");
+    height: 300px;
+    grid-column: 1/span 6;
+}
+.img-2{
+    background-image: url("../images/indonesia.png");
+    grid-column: 7/span 6;
+}
+.img-3{
+    background-image: url("../images/srilanka.png");
+    grid-column: 1/span 4;
+}
+.img-4{
+    background-image: url("../images/north-america.png");
+    grid-column: 5/span 4;
+}
+.img-5{
+    background-image: url("../images/kashmir.png");
+    grid-column: 9/span 4;
+}
+.img-6{
+    background-image: url("../images/bangladesh.png");
+    grid-column: 1/span 5;    
+}
+.img-7{
+    background-image: url("../images/bandarban.png");
+    grid-column: 6/span 7;
+}
+.img-1, .img-2, .img-3, .img-4, .img-5, .img-6, .img-7{
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 16px;
+    
+    color: #FFF;
+    font-size: 32px;
+    font-weight: 800;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* features related styles */
+.features-heading{
+    text-align: center;
+}
+.features-heading p{
+    color: rgba(19, 19, 24, 0.70);
+    line-height: 26px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+.features-tab{
+    margin-top: 48px;
+    display: grid;
+    gap: 50px;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+}
+.features-details{
+    padding: 32px;
+    border-radius: 16px;
+}
+.features-details p{
+    color: #5A5A5D;
+    line-height: 26px;
+}
+.features-details h2{
+    color: #141414;
+    font-size: 24px;
+    font-weight: 800;
+    margin: 32px 0 16px 0;
+}
+#service{
+    background: #29CEF60D;
+    border: 3px solid #29CEF633;
+    grid-column: 7/span 6;
+}
+#price{
+    background: #E944440D;
+    border: 3px solid #E9444433;
+    grid-column: 4/span 6;
+}
+#hotel{
+    background: #FBB5630D;
+    border: 3px solid #FBB56333;
+    grid-column: 1/span 6;
+}
+
+/* newsletter related styles */
+.newsletter-container{
+    margin: 100px 0;
+    display: flex;
+    justify-content: space-between;
+}
+.newsletter-content{
+    border-radius: 16px;
+    border: 3px solid #F1023E;
+    padding: 40px;
+    width: 35%;
+}
+.newsletter-content h2{
+    color: #141414;
+    font-size: 24px;
+    font-weight: 800;
+    margin-bottom: 16px;
+}
+.newsletter-content p{
+    max-width: 350px;
+    color: #5A5A5D;
+    line-height: 26px; 
+}
+.newsletter-content hr{
+    background: rgba(19, 19, 24, 0.10);
+    border-color: rgba(19, 19, 24, 0.10);
+    color: rgba(19, 19, 24, 0.10);
+    height: 1px;
+    margin: 24px 0;
+}
+.newsletter-content .subscribe-form{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.subscribe-form input[type="text"], .subscribe-form input[type="email"]{
+    border-radius: 8px;
+    background: rgba(19, 19, 24, 0.05);
+    border: none;
+    outline: none;
+    padding: 16px 20px;
+    color: rgba(19, 19, 24, 0.30);
+    font-size: 16px;
+}
+.subscribe-form .btn-primary{
+    margin-top: 8px;
+}
+.discount-container{
+    background: url("../images/discount.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 432px;
+    border-radius: 16px;
+    width: 50%;
+    position: relative;
+}
+.discount-content{
+    position: absolute;
+    border-radius: 16px;
+    background: #F1023E;
+    padding: 25px 35px;
+    text-align: center;
+    transform: rotate(-25deg);
+    bottom: 60px;
+    right: 10px;
+}
+.discount-content p{
+    color: #FFF;
+    font-size: 24px;
+    margin-bottom: 4px;
+}
+.discount-content h3{
+    color: #FFF;
+    font-size: 32px;
+    font-weight: 800;
+}
+
+/* footer related styles */
+.footer{
+    background: rgba(19, 19, 24, 0.05);
+    text-align: center;
+    padding: 100px 0;
+}
+.footer .logo{
+    margin-bottom: 15px;
+}
+.footer p{
+    color: #5A5A5D;
+    line-height: 26px; 
+    max-width: 800px;
+    margin: 0 auto;
+    margin-bottom: 32px;
+}
+.footer hr{
+    margin: 50px auto;
+    max-width: 800px;
+    background: rgba(19, 19, 24, 0.05);
+    color: rgba(19, 19, 24, 0.05);
+    border-color: rgba(19, 19, 24, 0.05);
+}
+.social-links{
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    list-style: none;
+}
+.footer p:last-child{
+    color: #131318;
+    font-weight: 300;
+    margin: 0 auto;
+}
